@@ -1,12 +1,12 @@
-# iTrak Terminal Management System
+# 🚌 iTrak Terminal Management System
 
-A web-based **Terminal Management System** designed to streamline transportation terminal operations by providing real-time driver tracking, RFID-based attendance, route management, and comprehensive reporting for terminal administrators and drivers.
+A web-based **Terminal Management System** designed to streamline transportation terminal operations by providing real-time driver tracking, RFID-based attendance, route management, and comprehensive reporting for terminal administrators, drivers, and passengers.
 
-## Project Overview
+## 🚀 Project Overview
 
 The application is built with **PHP**, **CodeIgniter 4**, and **MySQL/MariaDB**, following the MVC architecture. It provides separate experiences for **Administrators**, **Drivers**, and **Passengers**, with each role having access to features relevant to their responsibilities.
 
-## User Roles
+## 👥 User Roles
 
 ### 1. Administrator
 
@@ -39,7 +39,7 @@ Passengers can:
 * Check live queue counts for R-2 Tupsan and R-3 Naasag.
 * Access public terminal information.
 
-## Key Features
+## 🚀 Key Features
 
 | Feature | Description |
 | --- | --- |
@@ -57,7 +57,7 @@ Passengers can:
 | **Excel Import** | Bulk import driver and vehicle records from Excel files. |
 | **Queue Management** | Terminal exit and queue exit workflows with position tracking. |
 
-## System Architecture
+## 🏗️ System Architecture
 
 The project follows the **Model-View-Controller (MVC)** architecture provided by CodeIgniter 4.
 
@@ -66,7 +66,7 @@ The project follows the **Model-View-Controller (MVC)** architecture provided by
 * **Views** Provide the user interface for the admin dashboard, driver portal, RFID scanners, and public displays.
 * **Routes** Define access points for terminal gates, main exits, and queue management.
 
-## Database
+## 🗄️ Database
 
 The system uses **MySQL/MariaDB** to manage its core data, including:
 
@@ -77,7 +77,7 @@ The system uses **MySQL/MariaDB** to manage its core data, including:
 * Violation reports
 * User accounts and roles
 
-## Demo Credentials
+## 🔐 Demo Credentials
 
 Use the following account to access the administrator features:
 
@@ -89,7 +89,7 @@ Use the following account to access the administrator features:
 
 > Note: These credentials are intended for local/demo use only. The admin account is seeded in the included SQL file.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 * **PHP 8.2+**
 * **CodeIgniter 4**
@@ -98,7 +98,7 @@ Use the following account to access the administrator features:
 * **PhpSpreadsheet** (Excel import)
 * **Composer**
 
-## How to Install & Run
+## 💻 How to Install & Run
 
 ### 1. Install the Requirements
 
@@ -201,15 +201,15 @@ Username: admin
 Password: password
 ```
 
-## Terminal Workflow
+## 🔄 Terminal Workflow
 
 **RFID Tap at Gate → IN Attendance Recorded → Live Queue Update → Main Exit → Fare Payment → OUT Attendance Recorded → Compliance Tracking**
 
-## Project Purpose
+## 🎯 Project Purpose
 
 This project was developed to demonstrate practical skills in **web development, database management, MVC architecture, CRUD operations, RFID integration, real-time analytics, payment processing, violation management, and transportation terminal operations**.
 
-## System Preview
+## 📸 System Preview
 
 ### Login
 ![Login](screenshots/Login.png)
