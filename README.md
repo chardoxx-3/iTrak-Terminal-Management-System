@@ -212,4 +212,4 @@ This project was developed to demonstrate practical skills in **web development,
 ## 📸 System Preview
 
 ### Login
-![Login](screenshots/Login.png)
+![Login](screenshots/login.png)
